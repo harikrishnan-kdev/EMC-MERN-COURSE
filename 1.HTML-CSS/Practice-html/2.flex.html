@@ -4,13 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>flex-box</title>
-    <style>
-      .box-ctn {
-        padding-bottom: 500px;
-      }
-    </style>
+   
   </head>
   <body>
+    <!-- below the elements for how the box-model looks like -->
     <div
       style="
         background-color: rgb(249, 231, 94);
@@ -50,49 +47,45 @@
             Content
           </div>
         </div>
-
-        <br />
-        <br />
-        <br />
-        <br />
-        <br />
-
-        <div
-          class="box-ctn"
-          style="display: flex; justify-content: space-around"
-        >
-          <div
-            style="
-              width: 100px;
-              height: 100px;
-              background-color: rgb(6, 127, 233);
-              border: 1px solid black;
-            "
-          >
-            BOX1
-          </div>
-          <div
-            style="
-              width: 100px;
-              height: 100px;
-              background-color: rgb(80, 160, 230);
-              border: 1px solid black;
-            "
-          >
-            BOX2
-          </div>
-          <div
-            style="
-              width: 100px;
-              height: 100px;
-              background-color: rgb(151, 187, 219);
-              border: 1px solid black;
-            "
-          >
-            BOX3
-          </div>
-        </div>
       </div>
     </div>
+
+    <br /><br />
+    <!-- using flex on a partent container which is having 3 childs boxes-->
+
+    <div class="box-ctn" style="display: flex; justify-content: space-around">
+      <div
+        style="
+          width: 100px;
+          height: 100px;
+          background-color: rgb(6, 127, 233);
+          border: 1px solid black;
+        "
+      >
+        BOX1
+      </div>
+      <div
+        style="
+          width: 100px;
+          height: 100px;
+          background-color: rgb(80, 160, 230);
+          border: 1px solid black;
+        "
+      >
+        BOX2
+      </div>
+      <div
+        style="
+          width: 100px;
+          height: 100px;
+          background-color: rgb(151, 187, 219);
+          border: 1px solid black;
+        "
+      >
+        BOX3
+      </div>
+    </div>
+
+    <br><br>
   </body>
 </html>
