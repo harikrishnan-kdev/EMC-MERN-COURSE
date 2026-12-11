@@ -11,9 +11,53 @@ This index links to the lessons in [`CoreBasics`](CoreBasics/). Topics are liste
 | [3-CSS-text-style.html](CoreBasics/3-CSS-text-style.html) | CSS text styling and typography |
 | [4-CSS-layout.html](CoreBasics/4-CSS-layout.html) | CSS layout concepts |
 
+## GitHub HTML preview URL tricks
+
+### 1. HTML Preview
+
+**URL format:**
+
+```text
+https://htmlpreview.github.io/?
+```
+
+- Copy the link above and paste it before your HTML file link.
+- That's it.
+
+**Example:**
+
+```text
+https://htmlpreview.github.io/?https://github.com/USERNAME/REPO/blob/main/CoreBasics/1-Elements.html
+```
+
+### 2. RawGitHack preview
+
+**URL format:**
+
+```text
+https://raw.githack.com/
+```
+
+- Open the file on GitHub and click **Raw** to get its raw URL.
+- Replace `raw.githubusercontent.com` in that URL with `raw.githack.com`.
+- This method works for individual files like HTML, CSS, and JS.
+
+**Example:**
+
+```text
+Raw URL:     https://raw.githubusercontent.com/USERNAME/REPO/main/CoreBasics/1-Elements.html
+Preview URL: https://raw.githack.com/USERNAME/REPO/main/CoreBasics/1-Elements.html
+```
+
+### Quick notes
+
+- No need to enable GitHub Pages.
+- Repository should be public.
+- Both methods allow HTML preview directly in a browser.
+
 ## HTML element reference
 
-The table below is a broad reference to current HTML elements, not a list of only the elements used in the lesson file. Each element name links to [1-Elements.html](CoreBasics/1-Elements.html). The less widely supported elements are marked **Experimental**.
+The table below is a broad reference to current HTML elements, not a list of only the elements used in the lesson file. Each element name links to [1-Elements.html](CoreBasics/1-Elements.html). Less widely supported elements are listed separately under [Experimental and evolving elements](#experimental-and-evolving-elements).
 
 | Element | Category | Purpose |
 | --- | --- | --- |
@@ -179,4 +223,4 @@ These historical elements are included for recognition, not as recommendations f
 | [`<tt>`](CoreBasics/1-Elements.html) | Monospaced text; use CSS or a semantic element |
 | [`<xmp>`](CoreBasics/1-Elements.html) | Displayed unparsed text; use `<pre>` and `<code>` |
 
-For element definitions and support details, see the [MDN HTML elements reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements).
+For element definitions and support details, see the [MDN HTML elements reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element).
